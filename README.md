@@ -20,6 +20,7 @@ A collection of awesome things.
 - [HTML](#html)
 - [Haskell](#haskell)
 - [Haxe](#haxe)
+- [Janet](#janet)
 - [Java](#java)
 - [JavaScript](#javascript)
 - [Jinja](#jinja)
@@ -473,6 +474,10 @@ A collection of awesome things.
 ## Haxe
 
 - [HaxeFoundation/haxe](https://github.com/HaxeFoundation/haxe) - Haxe - The Cross-Platform Toolkit
+
+## Janet
+
+- [jennystats/janet-query](https://github.com/jennystats/janet-query) - Verified engine-agnostic query trees for DuckDB and Rayforce
 
 ## Java
 
