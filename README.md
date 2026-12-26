@@ -123,6 +123,7 @@ A collection of awesome things.
 - [PowerDNS/pdns](https://github.com/PowerDNS/pdns) - PowerDNS Authoritative, PowerDNS Recursor, dnsdist
 - [Query-farm/httpserver](https://github.com/Query-farm/httpserver) - DuckDB extension for serving SQL queries over HTTP and returning JSON results.
 - [cmu-db/noisepage](https://github.com/cmu-db/noisepage) - Self-Driving Database Management System from Carnegie Mellon University
+- [cwida/duckpgq-extension](https://github.com/cwida/duckpgq-extension) - DuckDB extension that adds support for SQL/PGQ and graph algorithms
 - [diegoglozano/duckdb-httpapi](https://github.com/diegoglozano/duckdb-httpapi) - DuckDB extension that exposes HTTP/HTTPS request functions (GET, POST, PUT, PATCH, DELETE, HEAD) as SQL scalar functions.
 - [draios/sysdig](https://github.com/draios/sysdig) - Linux system exploration and troubleshooting tool with first class support for containers
 - [drk1wi/Portspoof](https://github.com/drk1wi/Portspoof) - Portspoof
@@ -1465,7 +1466,7 @@ A collection of awesome things.
 - [ohaswin/pyscan](https://github.com/ohaswin/pyscan) - python dependency vulnerability scanner, written in Rust.
 - [osohq/oso](https://github.com/osohq/oso) - Legacy Oso open source library (archived)
 - [parseablehq/parseable](https://github.com/parseablehq/parseable) - Parseable is an open source, unified infrastructure observability platform built in Rust on a data lake architecture. It tracks logs, metrics, traces, and events across apps, agents, and systems, reducing storage costs by up to 90% through columnar telemetry compression.
-- [patrickdevivo/askgit](https://github.com/patrickdevivo/askgit) - Query local Git history with SQL
+- [patrickdevivo/askgit](https://github.com/patrickdevivo/askgit) - Query local Git history, diffs, blame, and files with DuckDB SQL
 - [paul-oms/prompt](https://github.com/paul-oms/prompt) - The terminal you deserve
 - [pemistahl/grex](https://github.com/pemistahl/grex) - A command-line tool and Rust library with Python bindings for generating regular expressions from user-provided test cases
 - [perspective-dev/perspective](https://github.com/perspective-dev/perspective) - A data visualization and analytics component, especially well-suited for large and/or streaming datasets.
@@ -1589,6 +1590,7 @@ A collection of awesome things.
 - [colinvkim/Radix](https://github.com/colinvkim/Radix) - Modern, extremely fast macOS disk space analyzer.
 - [consolelabs/hidden](https://github.com/consolelabs/hidden) - An ultra-light MacOS utility that helps hide menu bar icons
 - [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) - Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook
+- [duckdb/dux](https://github.com/duckdb/dux) - Prototype builds of the DUX desktop app and their update feeds
 - [exelban/stats](https://github.com/exelban/stats) - macOS system monitor in your menu bar
 - [glushchenko/fsnotes](https://github.com/glushchenko/fsnotes) - Fast Markdown note-taking app for Mac and iPhone
 - [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) -  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
